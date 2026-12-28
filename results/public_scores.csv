@@ -1,0 +1,3 @@
+submission,method,public_roc_auc,rank_at_submission
+1,E4,0.8616,549
+2,FiveModels,0.8638,132

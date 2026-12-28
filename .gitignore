@@ -1,0 +1,17 @@
+data/raw/
+output/
+*.csv
+!results/*.csv
+results/*oof*.csv
+*.zip
+*.npy
+*.pkl
+*.joblib
+*.parquet
+catboost_info/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env*
+desktop.ini
+.DS_Store
